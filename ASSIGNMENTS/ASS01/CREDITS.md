@@ -1,0 +1,9 @@
+# เครดิตรูปภาพ (Wikimedia Commons) — ครอปและปรับขนาดเพื่อใช้ในวิดีโอ
+
+- ภาพ router: [3Com OfficeConnect ADSL Wireless 11g Firewall Router 2012-10-28-0869.jpg](https://commons.wikimedia.org/wiki/File:3Com_OfficeConnect_ADSL_Wireless_11g_Firewall_Router_2012-10-28-0869.jpg) — Slick — CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+- ภาพ server: [Technician with laptop working on server rack at NERSC.jpg](https://commons.wikimedia.org/wiki/File:Technician_with_laptop_working_on_server_rack_at_NERSC.jpg) — Derrick Coetzee from Berkeley, CA, USA — CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+- ภาพ suns: [Olaus Magnus - On Lunar Halos and More About the Reflections of the Sun.jpg](https://commons.wikimedia.org/wiki/File:Olaus_Magnus_-_On_Lunar_Halos_and_More_About_the_Reflections_of_the_Sun.jpg) — Olaus Magnus — Public domain 
+- ภาพ lhc: [Views of the LHC tunnel sector 3-4, tirage 2.jpg](https://commons.wikimedia.org/wiki/File:Views_of_the_LHC_tunnel_sector_3-4,_tirage_2.jpg) — Maximilien Brice (CERN) — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+- ภาพ elevator: [Schindler 330A hydraulic elevator interior with cascading doors.jpg](https://commons.wikimedia.org/wiki/File:Schindler_330A_hydraulic_elevator_interior_with_cascading_doors.jpg) — Baron Maddock — CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+- ภาพ rescue: [US Navy 040419-N-8921O-004 Senior Chief Aviation Machinist's Mate Philip Meyers, of Dallas, Texas, stands-by to receive radio contact from an UH-3H Sea King.jpg](https://commons.wikimedia.org/wiki/File:US_Navy_040419-N-8921O-004_Senior_Chief_Aviation_Machinist%27s_Mate_Philip_Meyers,_of_Dallas,_Texas,_stands-by_to_receive_radio_contact_from_an_UH-3H_Sea_King.jpg) — U.S. Navy photo by Photographer's Mate Airman Chris Otsen. — Public domain 
+- ภาพ voyager: [Voyager spacecraft.jpg](https://commons.wikimedia.org/wiki/File:Voyager_spacecraft.jpg) — NASA/JPL — Public domain 
